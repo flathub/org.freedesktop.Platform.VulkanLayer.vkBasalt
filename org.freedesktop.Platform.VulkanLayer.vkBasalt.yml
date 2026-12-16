@@ -27,8 +27,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/KhronosGroup/SPIRV-Headers.git
-        tag: vulkan-sdk-1.4.363.0
-        commit: 496543121ce6419f23d6fa5d7194ba66c36212d2
+        tag: vulkan-sdk-1.4.370.0
+        commit: fb1379425b16e58dcbdda7be0f8604a7f5cdce78
         x-checker-data:
           type: git
           tag-pattern: ^vulkan-sdk-([\d.]+)$
